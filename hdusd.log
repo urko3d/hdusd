@@ -1,0 +1,30 @@
+2026-12-01 10:33:35,730 INFO hdusd.init [6272]:  Loading USD Hydra addon version=(2, 0, 0), build=9288f80
+2026-12-01 10:33:36,362 DEBUG hdusd.properties [6272]:  Render Delegates, {'HdCyclesPlugin': 'Cycles', 'HdStormRendererPlugin': 'Storm'}
+2026-12-01 10:33:37,689 DEBUG hdusd.init [6272]:  register
+2026-12-01 10:33:38,807 DEBUG hdusd.engine [6272]:  on_depsgraph_update, <bpy_struct, Depsgraph at 0x00000214E18EA0A0>
+2026-12-01 10:33:41,488 DEBUG hdusd.engine [6272]:  on_depsgraph_update, <bpy_struct, Depsgraph at 0x00000214E18EA0A0>
+2026-12-01 10:33:41,494 DEBUG hdusd.engine [6272]:  view_update, 2289084815624
+2026-12-01 10:33:41,495 DEBUG hdusd.utils [6272]:  Start sync
+2026-12-01 10:33:41,571 DEBUG hdusd.utils [6272]:  Creating image temp pid dir, C:\Users\URKO\AppData\Local\Temp\hdusd\33652
+2026-12-01 10:33:41,579 DEBUG hdusd.utils [6272]:  sync, <bpy_struct, Depsgraph at 0x00000214E18EA0A0>
+2026-12-01 10:33:41,580 DEBUG hdusd.export.object [6272]:  sync, <bpy_struct, Object("Cube") at 0x00000214E186F208, evaluated>, 0
+2026-12-01 10:33:41,583 DEBUG hdusd.export.mesh [6272]:  sync, <bpy_struct, Mesh("Cube") at 0x00000214E18D8B88, evaluated>, <bpy_struct, Object("Cube") at 0x00000214E186F208, evaluated>
+2026-12-01 10:33:41,587 DEBUG hdusd.export.object [6272]:  sync, <bpy_struct, Object("Light") at 0x00000214E186E408, evaluated>, 0
+2026-12-01 10:33:41,588 DEBUG hdusd.export.light [6272]:  sync, <bpy_struct, PointLight("Light") at 0x00000214E1656C08, evaluated>, <bpy_struct, Object("Light") at 0x00000214E186E408, evaluated>
+2026-12-01 10:33:41,590 DEBUG hdusd.utils [6272]:  Finish sync
+2026-12-01 10:33:41,591 DEBUG hdusd.engine [6272]:  view_draw, 2289084815624
+2026-12-01 10:33:41,592 DEBUG hdusd.utils [6272]:  Draw
+2026-12-01 10:33:41,595 DEBUG hdusd.utils [6272]:  complexity: 1.0
+2026-12-01 10:33:41,596 DEBUG hdusd.utils [6272]:  enableSceneMaterials: True
+2026-12-01 10:33:41,598 DEBUG hdusd.utils [6272]:  drawMode: DRAW_SHADED_SMOOTH
+2026-12-01 10:33:41,603 DEBUG hdusd.utils [6272]:  materialMode: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__instance_size__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'applyRenderState', 'bboxLineColor', 'bboxLineDashSize', 'bboxes', 'clearColor', 'clipPlanes', 'colorCorrectionMode', 'complexity', 'cullStyle', 'drawMode', 'enableLighting', 'enableSampleAlphaToCoverage', 'enableSceneLights', 'enableSceneMaterials', 'enableUsdDrawModes', 'forceRefresh', 'frame', 'gammaCorrectColors', 'highlight', 'ocioColorSpace', 'ocioDisplay', 'ocioLook', 'ocioView', 'overrideColor', 'renderResolution', 'showGuides', 'showProxy', 'showRender', 'wireframeColor']
+2026-12-01 10:33:41,866 DEBUG hdusd.utils [6272]:  Status: Rendering Done | Time: 00:00.26
+2026-12-01 10:33:46,556 DEBUG hdusd.engine [6272]:  on_depsgraph_update, <bpy_struct, Depsgraph at 0x00000214E18EA0A0>
+2026-12-01 10:33:46,558 DEBUG hdusd.engine [6272]:  view_update, 2289084815624
+2026-12-01 10:33:46,562 ERROR hdusd.utils [6272]:  
+	Error in 'pxrBlender_v26_08__pxrReserved__::HgiInteropOpenGL::~HgiInteropOpenGL' at line 118 in file C:\db\build\S\VS1764R\build\usd\src\external_usd\pxr\imaging\hgiInterop\opengl.cpp : 'Failed verification: ' glGetError() == GL_NO_ERROR ''
+	Error in 'pxrBlender_v26_08__pxrReserved__::`anonymous-namespace'::_DestroyDescriptorCacheItem' at line 214 in file C:\db\build\S\VS1764R\build\usd\src\external_usd\pxr\imaging\hgiGL\contextArena.cpp : '_DestroyDescriptorCacheItem: Found invalid framebuffer 18 in cache.
+'
+	Error in 'pxrBlender_v26_08__pxrReserved__::`anonymous-namespace'::_DestroyDescriptorCacheItem' at line 214 in file C:\db\build\S\VS1764R\build\usd\src\external_usd\pxr\imaging\hgiGL\contextArena.cpp : '_DestroyDescriptorCacheItem: Found invalid framebuffer 19 in cache.
+'
+2026-12-01 10:33:46,563 DEBUG hdusd.utils [6272]:  sync_update, <bpy_struct, Scene("Scene") at 0x00000214E17EA048, evaluated>, <class 'bpy.types.Scene'>

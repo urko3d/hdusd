@@ -1,0 +1,22 @@
+{
+    "Plugins": [
+        {
+            "Info": {
+                "Types": {
+                    "HdCyclesPlugin": {
+                        "bases": [
+                            "HdRendererPlugin"
+                        ],
+                        "displayName": "Cycles",
+                        "priority": 0
+                    }
+                }
+            },
+            "LibraryPath": "../hdCycles.dll",
+            "Name": "HdCyclesPlugin",
+            "ResourcePath": "../../",
+            "Root": "..",
+            "Type": "library"
+        }
+    ]
+}
